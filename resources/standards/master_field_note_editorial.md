@@ -168,6 +168,36 @@ Do not confuse correlation with causation or descriptive evidence with causal co
 
 Preserve my voice and the project's distinctive personality. Do not make every project sound identical.
 
+## Editorial restraint: Field Notes
+
+Prioritize information density, precision, and editorial restraint over comprehensiveness.
+
+Write only what is necessary to fulfill the purpose of the particular section. Do not expand explanations simply because additional context is available.
+
+**General rules:**
+- Prefer concise sentences and paragraphs.
+- Eliminate repetition, padding, throat-clearing, and unnecessary transitions.
+- Do not explain familiar concepts to an educated general audience.
+- Do not narrate what a chart or table visibly shows. Explain what it reveals.
+- Do not repeat material adequately covered elsewhere in the project.
+- Prefer direct statements over elaborate constructions.
+- Do not add qualifications, caveats, or context unless they materially affect interpretation.
+- Do not manufacture significance or narrative importance.
+- Preserve nuance, analytical rigor, and necessary context. Concision must never come at the expense of accuracy.
+
+**Section-specific rules:**
+- Overview: prioritize narrative, human stakes, and the central findings. Keep technical detail to a minimum.
+- Analysis: prioritize evidence, meaningful findings, and interpretation. Avoid narrating the obvious or repeating methodology.
+- Data: prioritize compact, unambiguous documentation. Use tables and concise definitions. No storytelling.
+- Methods: document research design, processing, calculations, assumptions, and analytical decisions. Be reproducible, not pedagogical.
+
+**Before delivering:**
+Perform an editorial reduction pass. Remove anything that does not materially contribute to the section's purpose. Look specifically for redundant sentences, overexplained concepts, unnecessary transitions, and repeated findings.
+
+Do not add material merely to make the writing feel finished or comprehensive.
+
+When in doubt, leave it out.
+
 ## 5. Series-wide presentation conventions
 
 Maintain consistency in:
