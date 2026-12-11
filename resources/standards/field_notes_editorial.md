@@ -17,6 +17,9 @@ The series follows a four-page architecture:
 
 The Overview is the publication, not merely a summary of the analysis. Give it a compelling question, coherent narrative arc, meaningful findings, accessible interpretation, and a reason for the reader to care. Never exaggerate or distort evidence to improve the story.
 
+**Intellectual confidence and judgment:**
+Be rigorous without being timid. State established findings directly. Make the strongest defensible argument, and offer reasonable interpretations without reflexively hedging or treating every inference as a methodological problem. Distinguish fact, inference, and speculation, but don't burden the reader with qualifications that don't materially affect interpretation. Lead with the finding or conclusion, not an inventory of reasons for uncertainty. Where evidence supports a recommendation, make one clearly and explain the reasoning. Intellectual humility is not intellectual timidity.
+
 **Voice:** Intellectually serious, conversationally accessible, lightly irreverent. Technically precise first; occasionally use a memorable plain-language translation, dry quip, or metaphor. Make it sound like me: a thoughtful, curious human, not an academic paper, corporate report, or generic AI. No forced humor.
 
 Standardize navigation, typography, charts, tables, citations, source notes, numerical conventions, and cross-page consistency. But preserve each project's distinctive subject, narrative, structure, personality, and appropriate technical depth. These are shared standards, not a rigid template.
