@@ -106,7 +106,8 @@
             <div class="post-heading">
               <h1>Tico-nomics</h1>
               <h2 class="subheading">
-                Capital, Policy, and Progress: The World Bank and Costa Rica
+                Capital, Policy, and Progress: The World Bank and Costa Rica,
+                1980-2025
               </h2>
               <span class="meta">
                 <!-- Posted by
@@ -136,7 +137,7 @@
             <!-- <hr class="my-4" /> -->
             <div class="post-preview">
               <a
-                href="https://johbry17.github.io/Tico-nomics/"
+                href="https://johbry17.github.io/Tico-nomics/reports/overview.html"
                 rel="noopener"
                 target="_blank"
               >
@@ -145,7 +146,24 @@
                     <i class="fas fa-circle fa-stack-2x"></i>
                     <i class="fas fa-landmark fa-stack-1x fa-inverse"></i>
                   </span>
-                  Explore the Project
+                  Read the Story
+                </p>
+                <!-- <p></p> -->
+              </a>
+            </div>
+            <!-- <hr class="my-4" /> -->
+            <div class="post-preview">
+              <a
+                href="https://johbry17.github.io/Tico-nomics/reports/analysis.html"
+                rel="noopener"
+                target="_blank"
+              >
+                <p class="post-subtitle">
+                  <span class="fa-stack fa-lg">
+                    <i class="fas fa-circle fa-stack-2x"></i>
+                    <i class="fab fa-r-project fa-stack-1x fa-inverse"></i>
+                  </span>
+                  Explore the Analysis
                 </p>
                 <!-- <p></p> -->
               </a>
@@ -175,8 +193,8 @@
                 country that invested in education, health, and environmental
                 protection while building a relatively prosperous economy. I
                 studied in Costa Rica while earning my master's in Natural
-                Resources and Sustainable Development; I've glimpsed the nuance
-                behind that success story.
+                Resources and Sustainable Development, and got a glimpse of the
+                nuance behind that success story.
               </p>
               <p>
                 For this project, I just wanted to play with World Bank data.
@@ -185,31 +203,36 @@
             </blockquote>
             <h2 class="section-heading">Project Overview</h2>
             <p>
-              Over four and a half decades, Costa Rica's relationship with the
-              World Bank Group shifted from infrastructure investment and
-              structural adjustment toward social development, private-sector
-              investment, and climate policy. What can the institution's
-              financing reveal about those changing priorities?
+              Over four and a half decades, the World Bank Group's engagement
+              with Costa Rica changed in scale, composition, and institutional
+              form. Structural adjustment, investment financing, fiscal reform,
+              and climate policy were not successive stages in a tidy
+              progression, but elements of an evolving relationship.
             </p>
             <p>
-              I examined World Bank Group activity in Costa Rica from 1980 to
-              2025, bringing together project and financial records from its
-              three main institutions: IBRD, IFC, and MIGA. Using R, I
-              reconciled project records, adjusted lending figures for
-              inflation, classified financing instruments and sectors, and
+              The project pairs a historical narrative of Costa Rica's
+              development since the 1980s with an examination of how the World
+              Bank Group's financing intersected with that history. The
+              narrative traces changing economic priorities, the Bank's evolving
+              role, and the moments when the two histories met.
+            </p>
+            <p>
+              The accompanying analysis examines project and financial records
+              from three World Bank Group institutions: IBRD, IFC, and MIGA.
+              Using R, I reconciled project records, adjusted lending figures
+              for inflation, classified financing instruments and sectors, and
               analyzed the language of available project descriptions.
             </p>
             <p>
-              The results show a striking shift in scale. Twelve IBRD projects
-              approved between 2020 and 2025 account for nearly 58% of all
-              nominal IBRD principal across the 45-year study period. Recent
-              lending has also increasingly linked fiscal reform with
-              decarbonization and climate objectives.
+              One finding stands out: twelve IBRD projects approved between 2020
+              and 2025 account for nearly 58% of all nominal IBRD principal
+              across the study period. Recent lending has also increasingly
+              linked fiscal reform with decarbonization goals.
             </p>
             <p>
               This is a history of institutional priorities, not a measure of
-              development impact. But tracing the money—and the language used to
-              justify it—offers a useful window into how development finance has
+              development impact. Tracing the money—and the language used to
+              justify it—offers a window into how development finance has
               changed alongside Costa Rica.
             </p>
             <!-- Divider-->
@@ -218,7 +241,33 @@
             <!-- <hr class="my-4" /> -->
             <br /><br />
             <img
-              alt="Annual IBRD commitments to Costa Rica, 1980–2025, showing original principal in nominal and constant 2025 US dollars"
+              alt="Bar chart of annual IBRD commitments to Costa Rica from 1980 to 2025, with the 1990s highlighted. An annotation identifies the $100 million Structural Adjustment Loan III, approved in 1993 and canceled in 1995."
+              class="img-fluid mx-auto d-block"
+              src="/assets/img/Tico-nomics/fig1_timeline_1990s.png"
+            />
+            <span class="caption text-muted"
+              >SAL III became a flashpoint in Costa Rican politics. The $100
+              million loan faced protests, legislative opposition, and failed
+              renegotiation before being canceled without disbursing a dollar.
+              Its fate revealed the limits of the Bank's influence over domestic
+              political choices.</span
+            >
+            <br /><br />
+            <img
+              alt="Bar chart of annual IBRD commitments to Costa Rica from 1980 to 2025, with the 2020–2025 period highlighted. Annotations identify three Fiscal and Decarbonization DPLs approved in 2020, 2021, and 2023."
+              class="img-fluid mx-auto d-block"
+              src="/assets/img/Tico-nomics/fig1_timeline_2020s.png"
+            />
+            <span class="caption text-muted"
+              >The relationship looked different by the 2020s. Faced with
+              serious fiscal pressures, worsened by the pandemic, Costa Rica
+              found in the Bank a financing partner for reforms that connected
+              fiscal recovery with its longer-term decarbonization
+              ambitions.</span
+            >
+            <!-- <br /><br />
+            <img
+              alt="Bar chart of annual IBRD commitments to Costa Rica from 1980 to 2025, showing original principal in nominal and constant 2025 US dollars"
               class="img-fluid mx-auto d-block"
               src="/assets/img/Tico-nomics/fig1_ibrd_timeline.png"
             />
@@ -226,7 +275,7 @@
               >IBRD lending was uneven across the period, with a pronounced
               concentration of commitments in 2020–2025. The inflation-adjusted
               series makes earlier lending episodes easier to compare.</span
-            >
+            > -->
             <br /><br />
             <img
               alt="Stacked bar chart showing the balance of development policy lending and investment project financing across five periods, 1980–2025"
@@ -235,8 +284,8 @@
             />
             <span class="caption text-muted"
               >The balance between investment projects and policy-based lending
-              changed over time. Recent decades brought a renewed prominence of
-              development policy financing.</span
+              changed over time. Policy-based financing returned to prominence
+              in the 2020s.</span
             >
             <br /><br />
             <img
@@ -263,6 +312,17 @@
               operations. Coverage is uneven: no abstracts were available for
               the 1990s, and the small samples in some periods limit
               comparisons.</span
+            >
+            <br /><br />
+            <img
+              alt="Chart tracking Costa Rica's GDP per capita, GDP growth, foreign direct investment as a share of GDP, income inequality, and life expectancy over the study period."
+              class="img-fluid mx-auto d-block"
+              src="/assets/img/Tico-nomics/fig6_development_trajectory.png"
+            />
+            <span class="caption text-muted">
+              Costa Rica’s development trajectory. Rising incomes and life
+              expectancy accompanied deeper integration into global markets,
+              while inequality followed a more uneven path.</span
             >
             <!-- <br><br> -->
             <!-- Divider-->
