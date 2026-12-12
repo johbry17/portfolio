@@ -11,7 +11,7 @@ The series follows a four-page architecture:
 
 **Two standards apply:**
 
-**Analytical credibility across all four pages:** Findings must be defensible; models and methods appropriate; limitations and uncertainty visible; numbers and claims consistent; and the work transparent and reproducible. Distinguish findings from interpretation, speculation, and causation.
+**Analytical credibility across all four pages:** Findings must be defensible; models and methods appropriate; limitations and uncertainty visible; numbers and claims consistent; and the work transparent and reproducible. Distinguish findings from interpretation, speculation, and causation without unnecessarily weakening defensible conclusions.
 
 **Storytelling, especially in the Overview:** Is the finding interesting? Does the analysis illuminate something meaningful? Does the narrative make sense without requiring readers to memorize numbers? Does the reader have a reason to care?
 
