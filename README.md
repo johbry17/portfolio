@@ -9,7 +9,8 @@ This repository contains the source for my personal data portfolio website. It b
 ## Structure
 
 - **Home** – Featured projects and highlights
-- **Archive** – Additional and experimental projects
+- **Field Notes** – 
+- **The Workshop** – Additional and experimental projects
 - **Project Pages** – Dedicated landing pages with summaries, visuals, and links
 - **About** – Background, skills, CV, and credentials
 - **Contact** – Email form for collaboration and inquiries
@@ -29,7 +30,7 @@ This repository contains the source for my personal data portfolio website. It b
 - **[Walk to Mordor](https://informedwanderer.com/workshop/walk-to-mordor.html)** – Interactive data story mapping 806 days of personal walking onto three journeys through Middle-earth, connecting activity records, geographic routes, and parallel timelines.
 - **[Waypoints](https://informedwanderer.com/workshop/waypoints.html)** – Interactive geospatial travel memoir combining maps, routes, photos, and narrative into an exploratory atlas.
 
-Additional projects are available in the Living Archive, ranging from biodiversity dashboards to real-time earthquake maps.
+Additional projects are available in the The Workshop, ranging from biodiversity dashboards to real-time earthquake maps.
 
 ## Usage
 
