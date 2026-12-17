@@ -11138,7 +11138,14 @@ header.masthead .post-heading .meta a {
   }
 }
 
+
+/* ────────────────────────────────────────────────────────────────────────────────────────── */
+/* ────────────────────────────────────────────────────────────────────────────────────────── */
+/* ────────────────────────────────────────────────────────────────────────────────────────── */
 /* ──── ADDITIONAL CSS, beyond Bootstrap defaults ─────────────────────────────────────────── */
+/* ────────────────────────────────────────────────────────────────────────────────────────── */
+/* ────────────────────────────────────────────────────────────────────────────────────────── */
+/* ────────────────────────────────────────────────────────────────────────────────────────── */
 
 /* ──── tableau css ─────────────────────────────────────────────────────────────────── */
 #tableau-viz {
@@ -11273,6 +11280,147 @@ header.masthead .post-heading .meta a {
     font-size: 2.25rem;
   }
 }
+
+/* ──── Reusable editorial project grid ───────────────────────────────────────────────── */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  row-gap: 2rem;
+  align-items: stretch;
+  margin: 2.5rem 0;
+}
+
+.project-grid .post-preview.has-thumb {
+  display: block;
+  min-width: 0;
+  border-top: 0;
+  padding-top: 0;
+}
+
+.project-grid .post-thumb-link {
+  display: block;
+  width: 100%;
+  flex: none;
+  margin-bottom: 1rem;
+}
+
+.project-grid .post-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.project-grid .post-thumb-body {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.project-grid > .post-preview:nth-child(2n + 3) {
+  position: relative;
+}
+
+.project-grid > .post-preview:nth-child(2n + 3)::before {
+  content: "";
+  position: absolute;
+  top: -1.5rem;
+  left: 0;
+  width: calc(200% + 2rem);
+  border-top: 1px solid #dee2e6;
+}
+
+@media (max-width: 767px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    row-gap: 2rem;
+  }
+
+  .project-grid > .post-preview:nth-child(2n + 3)::before {
+    display: none;
+  }
+
+  .project-grid > .post-preview + .post-preview {
+    border-top: 1px solid #dee2e6;
+    padding-top: 2rem;
+  }
+}
+
+/* ──── Homepage: editorial project grid (Alternate, with vertical divider) ────────────────────────────────── */
+
+/* ──── Editorial project grid (Alternate, with vertical divider) ──── */
+
+/* .project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  row-gap: 2rem;
+  position: relative;
+  margin: 2.5rem 0;
+}
+
+.project-grid .post-preview.has-thumb {
+  display: block;
+  min-width: 0;
+}
+
+.project-grid .post-thumb-link {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.project-grid .post-thumb {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.project-grid > .post-preview:nth-child(2n + 3) {
+  position: relative;
+}
+
+.project-grid > .post-preview:nth-child(2n + 3)::before {
+  content: "";
+  position: absolute;
+  top: -1rem;
+  left: 0;
+  width: calc(200% + 2rem);
+  border-top: 1px solid #dee2e6;
+}
+
+.project-grid::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  border-left: 1px solid #dee2e6;
+}
+
+@media (max-width: 767px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    row-gap: 2rem;
+  }
+
+  .project-grid::after {
+    display: none;
+  }
+
+  .project-grid > .post-preview:nth-child(2n + 3)::before {
+    display: none;
+  }
+
+  .project-grid > .post-preview + .post-preview {
+    border-top: 1px solid #dee2e6;
+    padding-top: 2rem;
+  }
+} */
 
 /* ──── Hire page supplemental links ─────────────────────────────────────────────────────────── */
 .supplemental-item {
