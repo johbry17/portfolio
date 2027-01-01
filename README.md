@@ -52,6 +52,6 @@ Thanks to Start Bootstrap for the [Clean Blog](https://startbootstrap.com/theme/
 
 ## Author
 
-Copyright &copy; Bryan C. Johns, <!-- START_DATE -->2026<!-- END_DATE -->  
+Copyright &copy; Bryan C. Johns, <!-- START_DATE -->2027<!-- END_DATE -->  
 [bryan.johns@informedwanderer.com](mailto:bryan.johns@informedwanderer.com) | [LinkedIn](https://www.linkedin.com/in/b-johns/) | [GitHub](https://github.com/johbry17) | [Portfolio](https://informedwanderer.com)  
 — Fluent in Data. Fluent in Human.
